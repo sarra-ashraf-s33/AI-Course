@@ -42,21 +42,21 @@ for i, name in zip(scores,customers) :
         worst_customer = name
 print('The customer with the lowest risk score : ',lowest_s )
 print('The customer with the higest risk score : ',higest_s )
-def show_report():
-   print('========== CUSTOMER RISK REPORT ==========')
 
-   print("\nName          Score        Risk")
-   print("------------------------------------------")
-   for name, score, risk in zip(customers, scores, risk_levels):
-        print(f"{name}\t\t{score}\t\t{risk}")
+print('========== CUSTOMER RISK REPORT ==========')
 
-   print('\t=============== SUMMARY ================')
-   print(f"High Risk : {s_high}")
-   print(f"Medium Risk : {s_meduim}")
-   print(f"Low Risk : {s_low}")
-   print(f"Average Score: {average:.2f}")
-   print(f'Best Customer :   {best_customer} {lowest_s}')
-   print(f'worst Customer :  {worst_customer} {higest_s}')
+print("\nName          Score        Risk")
+print("------------------------------------------")
+for name, score, risk in zip(customers, scores, risk_levels):
+     print(f"{name}\t\t{score}\t\t{risk}")
+
+print('\t=============== SUMMARY ================')
+print(f"High Risk : {s_high}")
+print(f"Medium Risk : {s_meduim}")
+print(f"Low Risk : {s_low}")
+print(f"Average Score: {average:.2f}")
+print(f'Best Customer :   {best_customer} {lowest_s}')
+print(f'worst Customer :  {worst_customer} {higest_s}')
 
 while True :
   print('\t========== MENU ==========')
@@ -64,7 +64,20 @@ while True :
   print('==========================')
   choice=input('enter your choice : ')
   if choice == "1" :
-      show_report()
+      print('========== CUSTOMER RISK REPORT ==========')
+
+      print("\nName          Score        Risk")
+      print("------------------------------------------")
+      for name, score, risk in zip(customers, scores, risk_levels):
+          print(f"{name}\t\t{score}\t\t{risk}")
+
+      print('\t=============== SUMMARY ================')
+      print(f"High Risk : {s_high}")
+      print(f"Medium Risk : {s_meduim}")
+      print(f"Low Risk : {s_low}")
+      print(f"Average Score: {average:.2f}")
+      print(f'Best Customer :   {best_customer} {lowest_s}')
+      print(f'worst Customer :  {worst_customer} {higest_s}')
   elif choice == '2':
         found = False
         name_s = input("Enter customer name: ")
