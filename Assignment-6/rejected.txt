@@ -1,0 +1,3 @@
+Hana Kamal-->['Phone must contain 11 digits']
+Karim Said-->['Email must contain exactly one @']
+Salma Amin-->['Invalid email extension']
